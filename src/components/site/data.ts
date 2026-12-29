@@ -5,10 +5,8 @@ export const links = {
   github: "https://github.com/suguslove10",
   linkedin: "https://www.linkedin.com/in/suguresh/",
   resume: resumeAsset.url,
-  grafana: "https://grafana.thesugu.com",
   site: "https://thesugu.com",
   snapbase: "https://getsnapbase.com",
-  status: "https://status.thesugu.com",
 };
 
 export const projects: {
@@ -49,10 +47,9 @@ export const projects: {
     title: "K3s Observability Stack",
     kind: "GitOps",
     problem: "Self-hosted services running blind — no metrics, logs or uptime checks.",
-    body: "Prometheus, Grafana, Loki and Alertmanager on k3s across two self-hosted VMs, deployed with ArgoCD. Traefik with Let's Encrypt SSL, Gatus for uptime. Live at grafana.thesugu.com and status.thesugu.com.",
-    metrics: [["2", "self-hosted VMs"], ["GitOps", "deployed"], ["Live", "status page"]],
+    body: "Prometheus, Grafana, Loki and Alertmanager on k3s across two self-hosted VMs, deployed with ArgoCD. Traefik with Let's Encrypt SSL, Gatus for uptime.",
+    metrics: [["2", "self-hosted VMs"], ["GitOps", "deployed"], ["Gatus", "uptime checks"]],
     tags: ["k3s", "ArgoCD", "Grafana", "Loki", "Traefik", "Gatus"],
-    href: "https://status.thesugu.com",
   },
 ];
 
