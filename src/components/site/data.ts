@@ -1,10 +1,8 @@
-import resumeAsset from "@/assets/resume.pdf.asset.json";
-
 export const links = {
   email: "sugugalag@gmail.com",
   github: "https://github.com/suguslove10",
   linkedin: "https://www.linkedin.com/in/suguresh/",
-  resume: resumeAsset.url,
+  resume: "/Suguresh_DevOps_Engineer_Resume.pdf",
   site: "https://thesugu.com",
   snapbase: "https://getsnapbase.com",
 };
@@ -29,7 +27,7 @@ export const projects: {
     title: "Fintech Platform Ops",
     kind: "Production",
     problem: "A live financial-services platform processing 2,000+ user records a day needs someone who owns it end to end.",
-    body: "Primary on-call for Rakshitha Finserv. Dokploy-managed Docker Swarm (1 manager, 2 private workers) on EC2, Next.js on Amplify, Node APIs, BullMQ workers, Redis and MongoDB Atlas across staging and production.",
+    body: "Primary on-call for the platform. Dokploy-managed Docker Swarm (1 manager, 2 private workers) on EC2, Next.js on Amplify, Node APIs, BullMQ workers, Redis and MongoDB Atlas across staging and production.",
     metrics: [["2,000+", "records / day"], ["−35%", "AWS cost"], ["24/7", "ownership"]],
     tags: ["EC2", "Docker Swarm", "Dokploy", "Amplify", "Redis", "MongoDB"],
   },
@@ -69,7 +67,7 @@ export const journey = [
     org: "Social Braynz",
     place: "Bengaluru",
     points: [
-      "Own AWS and production ops for Rakshitha Finserv — 2,000+ user records a day",
+      "Own AWS and production ops for a live financial-services platform — 2,000+ user records a day",
       "Run a Dokploy Docker Swarm on EC2 plus Amplify, Redis/BullMQ and MongoDB Atlas",
       "Ship features with AI-assisted coding alongside infra work",
       "Cut an internal project's AWS bill ~30–35% (₹10k → ₹6.5–7k)",
