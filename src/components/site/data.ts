@@ -63,7 +63,7 @@ export const stack: { group: string; items: string[] }[] = [
 export const journey = [
   {
     when: "May 2026 — now",
-    role: "Cloud & DevOps Engineer",
+    role: "Associate Cloud Engineer",
     org: "Social Braynz",
     place: "Bengaluru",
     points: [
@@ -75,7 +75,7 @@ export const journey = [
   },
   {
     when: "May 2025 — Apr 2026",
-    role: "Cloud & DevOps Engineer",
+    role: "Associate Cloud Engineer",
     org: "Seabed2Crest Technologies",
     place: "Bengaluru",
     points: [
@@ -98,7 +98,7 @@ export const journey = [
   },
   {
     when: "2020 — 2024",
-    role: "B.E. Electronics & Computer Engineering",
+    role: "B.Tech Electronics & Computer Engineering",
     org: "Reva University",
     place: "Bengaluru",
     points: ["Self-taught Linux, cloud and DevOps alongside coursework"],
